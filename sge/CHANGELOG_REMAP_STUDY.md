@@ -144,3 +144,10 @@ fuera 10 combinaciones celda-semilla de datos (Keijzer-14 con m = 20 y sin ruido
 que las 43 984 ejecuciones ya hechas no cambian. Test `TestOverflowLoss`. Se re-ejecutan las 16 tareas
 (el lanzador reutiliza las hechas) con `ALLOW_COMMIT_CHANGE=1` y se repite el análisis prerregistrado sin
 cambios. Tag `remap-confirmation-v1.1`.
+
+**Re-ejecución (2026-11-11).** Campaña `meta/remap_confirmation_20261111-095631` (commit 9d7ec29): las 16
+tareas, 0 errores, 158 s; el lanzador reutilizó las 43 984 ya hechas. Análisis prerregistrado sin cambios
+sobre las 44 000 ejecuciones, 20 semillas de datos completas en las 40 celdas. Resultado final: H-A1
+confirmada (Page, p Holm 0,006; ×1,52 con λ = 0,1), H-C1 confirmada (p Holm 0,004; ×0,87), NR no inferior
+(NRMSE −6,0 %), H-C2 confirmada; H-A2, H-A3, H-E1 y H-E2 no apoyadas. Las cifras apenas cambian respecto a
+la campaña con las 16 ejecuciones ausentes.
