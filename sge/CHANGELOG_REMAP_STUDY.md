@@ -151,3 +151,13 @@ sobre las 44 000 ejecuciones, 20 semillas de datos completas en las 40 celdas. R
 confirmada (Page, p Holm 0,006; ×1,52 con λ = 0,1), H-C1 confirmada (p Holm 0,004; ×0,87), NR no inferior
 (NRMSE −6,0 %), H-C2 confirmada; H-A2, H-A3, H-E1 y H-E2 no apoyadas. Las cifras apenas cambian respecto a
 la campaña con las 16 ejecuciones ausentes.
+
+## 2026-12-01: análisis exploratorio para la revisión del artículo GECCO
+
+No prerregistrado; no cambia el análisis congelado. `examples/analyze_remap_exploratory.py` (+ 4 tests en
+`tests/test_analyze_remap_exploratory.py`) y `server/run_remap_exploratory.sh`:
+- X1: PSGE-PP frente a PSGE con entropía final parecida (pares fijos PP 0,05/PSGE 0,02, PP 0,1/PSGE 0,02 y
+  PP 0,1/PSGE 0,05, y emparejamiento por celda), para separar re-mapeo y concentración de la gramática.
+- X2: Spearman parcial APG+ATG–brecha controlando la NRMSE de test, a través de celdas y dentro de cada celda.
+- X3: contrastes principales y NR sin Keijzer-4 ni Keijzer-14.
+- X4: CSV de trayectorias por generación (re-mapeo, entropía, KL) para la figura del artículo.
